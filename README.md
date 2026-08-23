@@ -36,7 +36,7 @@ Build out the `<App>`, `<ShowDetails>`, and `<ShowSelection>` components to rend
 7. Within the `<nav>`, each show is rendered as `<a class="show">` with the name of the show as both the key and the text of the anchor.
 8. When a show is clicked, the selected show is updated in state to the show that was clicked.
 
-### App
+### App/
 
 9. `<App>` imports the array from `data` into a state variable. Look very carefully at the
    location of `data.js`! It is not a sibling of `App.jsx`.
